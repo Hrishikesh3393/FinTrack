@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+  <%- include('../partials/header') %>
+  <body>
+    <div class="container mt-5">
+      <h2>Add New Entry</h2>
+      <form action="/entries" method="POST">
+        <div class="form-group my-2">
+          <label>Category</label>
+          <select name="category" class="form-control" required>
+            <option value="Investment">Investment</option>
+            <option value="Insurance">Insurance</option>
+            <option value="Policy">Policy</option>
+          </select>
+        </div>
+
+        <div class="form-group my-2">
+          <label>Type</label>
+          <select name="type" class="form-control" required>
+            <option value="Stocks">Stocks</option>
+            <option value="Mutual Funds">Mutual Funds</option>
+            <option value="Bonds">Bonds</option>
+            <option value="Real Estate">Real Estate</option>
+            <option value="Health Insurance">Health Insurance</option>
+            <option value="Life Insurance">Life Insurance</option>
+            <option value="Term Plan">Term Plan</option>
+            <option value="Vehicle Insurance">Vehicle Insurance</option>
+            <option value="Others">Others</option>
+          </select>
+        </div>
+
+        <div class="form-group my-2">
+          <label>Amount</label>
+          <input type="number" name="amount" class="form-control" required />
+        </div>
+
+        <div class="form-group my-2">
+          <label>Date</label>
+          <input type="date" name="date" class="form-control" />
+        </div>
+
+        <div class="form-group my-2">
+          <label>Description</label>
+          <textarea
+            name="description"
+            class="form-control"
+            placeholder="Optional..."
+          ></textarea>
+        </div>
+
+        <button class="btn btn-success">Add Entry</button>
+        <a href="/dashboard" class="btn btn-secondary">Cancel</a>
+      </form>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+  <%- include('../partials/header') %>
+  <body>
+    <div class="container mt-5">
+      <h2>Add Financial Entry</h2>
+      <form action="/entries/new" method="POST">
+        <select name="category" class="form-control my-2" required>
+          <option value="">Select Category</option>
+          <option>Investment</option>
+          <option>Insurance</option>
+          <option>Policy</option>
+        </select>
+        <input
+          type="text"
+          name="type"
+          placeholder="Type (e.g. Stocks, Life Insurance)"
+          class="form-control my-2"
+          required
+        />
+        <input
+          type="number"
+          name="amount"
+          placeholder="Amount"
+          class="form-control my-2"
+          required
+        />
+        <input type="date" name="date" class="form-control my-2" />
+        <textarea
+          name="description"
+          class="form-control my-2"
+          placeholder="Description (optional)"
+        ></textarea>
+        <button class="btn btn-primary">Add Entry</button>
+        <a href="/dashboard" class="btn btn-secondary">Cancel</a>
+      </form>
+    </div>
+  </body>
+</html>

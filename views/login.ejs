@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+  <%- include('partials/header') %>
+  <body>
+    <div class="container mt-5">
+      <h2>Login</h2>
+      <form action="/login" method="POST">
+        <input
+          type="email"
+          name="email"
+          placeholder="Email"
+          class="form-control my-2"
+          required
+        />
+        <input
+          type="password"
+          name="password"
+          placeholder="Password"
+          class="form-control my-2"
+          required
+        />
+        <button class="btn btn-success">Login</button>
+      </form>
+      <a href="/register">Don't have an account?</a>
+    </div>
+  </body>
+</html>
